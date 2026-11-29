@@ -36,7 +36,7 @@ FAHHEMNI is an intelligent tutoring web application designed to help students un
 2. Install the required Python packages:
 
 ```bash
-py -3.12 -m pip install -r requirements.txt
+py -3.12 -m pip install -r requirement.txt
 ```
 
 3. For Private Mode, install Ollama and download the model:
