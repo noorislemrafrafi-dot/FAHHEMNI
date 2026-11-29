@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: #10243c;
+  border-bottom: 1px solid #24425f;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #43d5e8;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #f5c76b;
+}
+
+header p {
+  color: #a9bfd3;
+  margin-top: 8px;
+}
+
+main {
+  width: 90%;
+  max-width: 700px;
+  margin: 35px auto;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.mascot {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #43d5e8;
+  margin-bottom: 10px;
+}
+
+.welcome p {
+  color: #b5c6d8;
+  line-height: 1.6;
+}
+
+.workspace,
+.result {
+  background: #11243a;
+  border: 1px solid #28445f;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #f5c76b;
+  margin-bottom: 22px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #c8d8e8;
+}
+
+textarea {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #365773;
+  background: #08182a;
+  color: white;
+  font-size: 16px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: 2px solid #43d5e8;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 10px;
+  background: #29bfd5;
+  color: #071426;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #65e0e9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.result h3 {
+  color: #43d5e8;
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+
+.result p {
+  color: #d0ddea;
+  line-height: 1.7;
+}
+
+.derja-box {
+  background: #193b48;
+  padding: 17px;
+  border-radius: 12px;
+  margin-top: 22px;
+}
+
+.encouragement {
+  color: #f5c76b !important;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+#loading {
+  color: #43d5e8;
+  text-align: center;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #849bb2;
+  font-size: 13px;
+  line-height: 1.8;
+}

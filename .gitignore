@@ -1,0 +1,21 @@
+
+# API keys and secrets
+.env
+.env.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Local databases and student data
+*.db
+*.sqlite3
+student_data/
+conversations/
+
+# Temporary files
+*.log
