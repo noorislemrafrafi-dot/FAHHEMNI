@@ -34,7 +34,12 @@ FAHHEMNI is an intelligent tutoring web application designed to help students un
 
 1. Clone or download this repository.
 2. Install the required Python packages:
-
+```bash
+cd /d C:\Users\hp\Desktop\FAHHEMNI
+```
+```bash
+dir
+```
 ```bash
 py -3.12 -m pip install -r requirements.txt
 ```
